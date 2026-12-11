@@ -1,0 +1,44 @@
+
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  background: #0b1020;
+  color: #f9fafb;
+}
+
+.page {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 32px 0;
+}
+
+h1, h2, h3 {
+  margin-top: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+input, select, textarea {
+  max-width: 100%;
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 20px 0;
+  }
+}
